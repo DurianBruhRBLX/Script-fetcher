@@ -1,0 +1,11 @@
+loadstring(game:HttpGetAsync("https://api.junkie-development.de/api/v1/luascripts/public/6f9d1dc873d1d5be372fbb95b646f4afee9062abd4e22df7fd24452f7bce18cd/download"))()
+game.StarterGui:SetCore("SendNotification", {
+    Title = "Thank u fearless",
+    Text = "Credits to fearless for fixing this script",
+    Duration = 3
+})
+game.StarterGui:SetCore("SendNotification", {
+    Title = "Discord invite copied",
+    Text = "https://discord.gg/bjqbQ33Br",
+    Duration = 3
+})
